@@ -146,7 +146,17 @@ public final class SalesDataGenerator {
             new Product("SKU-6002", "Ballpoint Pen Blue", "Stationery",
                     new BigDecimal("0.30"), 0.40));
 
-    private SalesDataGenerator() {
+    public SalesDataGenerator() {
+    }
+
+    /**
+     * Lab-04: writes one random month of {@code rowsPerBranchPerDay} rows per
+     * branch file below {@code dataDir} (the same output as the four-argument
+     * command line form).
+     */
+    public void generate(YearMonth month, int rowsPerBranchPerDay, long seed,
+            Path dataDir) throws IOException {
+        writeMeasurementMonth(dataDir, month, rowsPerBranchPerDay, seed);
     }
 
     /**
