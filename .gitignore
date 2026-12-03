@@ -19,4 +19,4 @@ Todo.json
 data-manual/
 # Lab-04 benchmark data (5,000 rows per branch per day), never committed
 data-lab04/
-SalesReport/
+/SalesReport/
