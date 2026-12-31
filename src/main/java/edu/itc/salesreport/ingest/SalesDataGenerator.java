@@ -116,7 +116,7 @@ public final class SalesDataGenerator {
             "Beverages", "Electronics", "Grocery", "Household",
             "Personal Care", "Stationery");
 
-    private static final List<String> BRANCHES = List.of("PNH", "REP", "BTB");
+    public static final List<String> BRANCHES = List.of("PNH", "REP", "BTB");
 
     private static final List<Product> CATALOGUE = List.of(
             new Product("SKU-1001", "Jasmine Rice 5kg", "Grocery",

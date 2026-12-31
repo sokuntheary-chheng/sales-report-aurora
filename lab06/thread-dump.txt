@@ -1,0 +1,311 @@
+﻿16440:
+2026-12-31 07:58:21
+Full thread dump Java HotSpot(TM) 64-Bit Server VM (25+37-LTS-3491 mixed mode, sharing):
+
+Threads class SMR info:
+_java_thread_list=0x000001e829e455f0, length=23, elements={
+0x000001e802cf2540, 0x000001e824737780, 0x000001e824737f40, 0x000001e8247398b0,
+0x000001e82473d5a0, 0x000001e82473e160, 0x000001e82473f0c0, 0x000001e82474aac0,
+0x000001e82475ed20, 0x000001e824a233d0, 0x000001e824a39860, 0x000001e829b9f4d0,
+0x000001e829b9dd60, 0x000001e829b9ed00, 0x000001e829b9e530, 0x000001e829744920,
+0x000001e8297450f0, 0x000001e829746090, 0x000001e829747030, 0x000001e829746860,
+0x000001e829747fd0, 0x000001e8297458c0, 0x000001e829747800
+}
+
+"main" #3 [12232] prio=5 os_prio=0 cpu=1921.88ms elapsed=145.16s tid=0x000001e802cf2540 nid=12232 waiting on condition  [0x00000059fe3ff000]
+   java.lang.Thread.State: WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@25/Native Method)
+	- parking to wait for  <0x0000000735a60668> (a java.util.concurrent.FutureTask)
+	at java.util.concurrent.locks.LockSupport.park(java.base@25/LockSupport.java:223)
+	at java.util.concurrent.FutureTask.awaitDone(java.base@25/FutureTask.java:511)
+	at java.util.concurrent.FutureTask.get(java.base@25/FutureTask.java:192)
+	at edu.itc.salesreport.engine.PoolReportEngine.generate(PoolReportEngine.java:35)
+	at edu.itc.salesreport.engine.ObserveRun.main(ObserveRun.java:45)
+
+"Reference Handler" #14 [25944] daemon prio=10 os_prio=2 cpu=15.62ms elapsed=145.14s tid=0x000001e824737780 nid=25944 waiting on condition  [0x00000059febff000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@25/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@25/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@25/Reference.java:208)
+
+"Finalizer" #15 [15772] daemon prio=8 os_prio=1 cpu=0.00ms elapsed=145.14s tid=0x000001e824737f40 nid=15772 in Object.wait()  [0x00000059fecff000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x0000000707287688> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.Object.wait(java.base@25/Object.java:351)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@25/ReferenceQueue.java:137)
+	at java.lang.ref.ReferenceQueue.remove(java.base@25/ReferenceQueue.java:215)
+	- locked <0x0000000707287688> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.Finalizer$FinalizerThread.run(java.base@25/Finalizer.java:165)
+
+"Signal Dispatcher" #16 [23304] daemon prio=9 os_prio=2 cpu=0.00ms elapsed=145.14s tid=0x000001e8247398b0 nid=23304 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Attach Listener" #17 [9160] daemon prio=5 os_prio=2 cpu=0.00ms elapsed=145.14s tid=0x000001e82473d5a0 nid=9160 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Service Thread" #18 [16436] daemon prio=9 os_prio=0 cpu=46.88ms elapsed=145.14s tid=0x000001e82473e160 nid=16436 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Monitor Deflation Thread" #19 [11920] daemon prio=9 os_prio=0 cpu=15.62ms elapsed=145.14s tid=0x000001e82473f0c0 nid=11920 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C2 CompilerThread0" #20 [10900] daemon prio=9 os_prio=2 cpu=2156.25ms elapsed=145.14s tid=0x000001e82474aac0 nid=10900 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"C1 CompilerThread0" #23 [25288] daemon prio=9 os_prio=2 cpu=453.12ms elapsed=145.14s tid=0x000001e82475ed20 nid=25288 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"Notification Thread" #24 [9380] daemon prio=9 os_prio=0 cpu=0.00ms elapsed=145.13s tid=0x000001e824a233d0 nid=9380 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Common-Cleaner" #25 [26704] daemon prio=8 os_prio=1 cpu=0.00ms elapsed=145.13s tid=0x000001e824a39860 nid=26704 in Object.wait()  [0x00000059ff4fe000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25/Native Method)
+	- waiting on <0x0000000707287740> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.Object.wait(java.base@25/Object.java:389)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@25/ReferenceQueue.java:123)
+	at java.lang.ref.ReferenceQueue.remove(java.base@25/ReferenceQueue.java:201)
+	- locked <0x0000000707287740> (a java.lang.ref.ReferenceQueue$Lock)
+	at jdk.internal.ref.CleanerImpl.run(java.base@25/CleanerImpl.java:146)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+	at jdk.internal.misc.InnocuousThread.run(java.base@25/InnocuousThread.java:148)
+
+"pool-337-thread-1" #4067 [18684] prio=5 os_prio=0 cpu=171.88ms elapsed=0.23s tid=0x000001e829b9f4d0 nid=18684 runnable  [0x00000059800fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashSet.add(java.base@25/HashSet.java:230)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:71)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-2" #4068 [27464] prio=5 os_prio=0 cpu=156.25ms elapsed=0.23s tid=0x000001e829b9dd60 nid=27464 runnable  [0x00000059801fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.String.split(java.base@25/String.java:3441)
+	at java.lang.String.split(java.base@25/String.java:3419)
+	at java.lang.String.split(java.base@25/String.java:3294)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:27)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-3" #4069 [15704] prio=5 os_prio=0 cpu=187.50ms elapsed=0.23s tid=0x000001e829b9ed00 nid=15704 runnable  [0x00000059802fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.putVal(java.base@25/HashMap.java:647)
+	at java.util.HashMap.put(java.base@25/HashMap.java:619)
+	at java.util.HashSet.add(java.base@25/HashSet.java:230)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:71)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-4" #4070 [4712] prio=5 os_prio=0 cpu=156.25ms elapsed=0.23s tid=0x000001e829b9e530 nid=4712 runnable  [0x0000005980cfe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.TreeMap.mergeValue(java.base@25/TreeMap.java:885)
+	at java.util.TreeMap.merge(java.base@25/TreeMap.java:773)
+	at edu.itc.salesreport.engine.MonthAggregator.add(MonthAggregator.java:78)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:71)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-5" #4071 [27612] prio=5 os_prio=0 cpu=140.62ms elapsed=0.23s tid=0x000001e829744920 nid=27612 runnable  [0x0000005980dfe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.io.BufferedReader.readLine(java.base@25/BufferedReader.java:400)
+	at java.nio.file.Files.readAllLines(java.base@25/Files.java:3088)
+	at edu.itc.salesreport.engine.DataFiles.read(DataFiles.java:56)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-6" #4072 [18760] prio=5 os_prio=0 cpu=187.50ms elapsed=0.23s tid=0x000001e8297450f0 nid=18760 runnable  [0x0000005980efe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.getNode(java.base@25/HashMap.java:579)
+	at java.util.HashMap.get(java.base@25/HashMap.java:565)
+	at java.lang.Enum.valueOf(java.base@25/Enum.java:287)
+	at edu.itc.salesreport.model.PaymentMethod.valueOf(PaymentMethod.java:4)
+	at edu.itc.salesreport.ingest.CsvTransactionParser$$Lambda/0x000000000f047200.apply(Unknown Source)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.field(CsvTransactionParser.java:76)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:45)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-7" #4073 [26296] prio=5 os_prio=0 cpu=156.25ms elapsed=0.23s tid=0x000001e829746090 nid=26296 runnable  [0x0000005980ffe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.hash(java.base@25/HashMap.java:338)
+	at java.util.HashMap.put(java.base@25/HashMap.java:619)
+	at java.time.format.DateTimeParseContext.setParsedField(java.base@25/DateTimeParseContext.java:365)
+	at java.time.format.DateTimeFormatterBuilder$NumberPrinterParser.setValue(java.base@25/DateTimeFormatterBuilder.java:3099)
+	at java.time.format.DateTimeFormatterBuilder$NumberPrinterParser.parse(java.base@25/DateTimeFormatterBuilder.java:3086)
+	at java.time.format.DateTimeFormatterBuilder$CompositePrinterParser.parse(java.base@25/DateTimeFormatterBuilder.java:2567)
+	at java.time.format.DateTimeFormatter.parseUnresolved0(java.base@25/DateTimeFormatter.java:2169)
+	at java.time.format.DateTimeFormatter.parseResolved0(java.base@25/DateTimeFormatter.java:2098)
+	at java.time.format.DateTimeFormatter.parse(java.base@25/DateTimeFormatter.java:2010)
+	at java.time.LocalDate.parse(java.base@25/LocalDate.java:437)
+	at java.time.LocalDate.parse(java.base@25/LocalDate.java:422)
+	at edu.itc.salesreport.ingest.CsvTransactionParser$$Lambda/0x000000000f046690.apply(Unknown Source)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.field(CsvTransactionParser.java:76)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:40)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-8" #4074 [2544] prio=5 os_prio=0 cpu=203.12ms elapsed=0.23s tid=0x000001e829747030 nid=2544 runnable  [0x00000059810fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.String.split(java.base@25/String.java:3441)
+	at java.lang.String.split(java.base@25/String.java:3419)
+	at java.lang.String.split(java.base@25/String.java:3294)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:27)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-9" #4075 [9996] prio=5 os_prio=0 cpu=218.75ms elapsed=0.23s tid=0x000001e829746860 nid=9996 runnable  [0x00000059811fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.hash(java.base@25/HashMap.java:338)
+	at java.util.HashMap.computeIfAbsent(java.base@25/HashMap.java:1200)
+	at edu.itc.salesreport.engine.MonthAggregator.add(MonthAggregator.java:79)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:71)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-10" #4076 [4040] prio=5 os_prio=0 cpu=187.50ms elapsed=0.23s tid=0x000001e829747fd0 nid=4040 runnable  [0x00000059812fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.String.split(java.base@25/String.java:3441)
+	at java.lang.String.split(java.base@25/String.java:3419)
+	at java.lang.String.split(java.base@25/String.java:3294)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:27)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-11" #4077 [20788] prio=5 os_prio=0 cpu=125.00ms elapsed=0.23s tid=0x000001e8297458c0 nid=20788 runnable  [0x00000059813fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.util.HashMap.getNode(java.base@25/HashMap.java:579)
+	at java.util.HashMap.get(java.base@25/HashMap.java:565)
+	at java.lang.Enum.valueOf(java.base@25/Enum.java:287)
+	at edu.itc.salesreport.model.PaymentMethod.valueOf(PaymentMethod.java:4)
+	at edu.itc.salesreport.ingest.CsvTransactionParser$$Lambda/0x000000000f047200.apply(Unknown Source)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.field(CsvTransactionParser.java:76)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:45)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"pool-337-thread-12" #4078 [12964] prio=5 os_prio=0 cpu=125.00ms elapsed=0.23s tid=0x000001e829747800 nid=12964 runnable  [0x00000059814fe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.String.split(java.base@25/String.java:3441)
+	at java.lang.String.split(java.base@25/String.java:3419)
+	at java.lang.String.split(java.base@25/String.java:3294)
+	at edu.itc.salesreport.ingest.CsvTransactionParser.parse(CsvTransactionParser.java:27)
+	at edu.itc.salesreport.engine.DataFiles.parse(DataFiles.java:70)
+	at edu.itc.salesreport.engine.DataFiles.aggregateFile(DataFiles.java:81)
+	at edu.itc.salesreport.engine.PoolReportEngine.lambda$generate$0(PoolReportEngine.java:30)
+	at edu.itc.salesreport.engine.PoolReportEngine$$Lambda/0x000000000f046000.call(Unknown Source)
+	at java.util.concurrent.FutureTask.run(java.base@25/FutureTask.java:328)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@25/ThreadPoolExecutor.java:1090)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@25/ThreadPoolExecutor.java:614)
+	at java.lang.Thread.runWith(java.base@25/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25/Thread.java:1474)
+
+"GC Thread#2" os_prio=2 cpu=6812.50ms elapsed=144.89s tid=0x000001e8245e2380 nid=23468 runnable  
+
+"GC Thread#8" os_prio=2 cpu=6546.88ms elapsed=144.89s tid=0x000001e8245dfcb0 nid=21488 runnable  
+
+"GC Thread#7" os_prio=2 cpu=6640.62ms elapsed=144.89s tid=0x000001e8245e34c0 nid=24988 runnable  
+
+"GC Thread#6" os_prio=2 cpu=6609.38ms elapsed=144.89s tid=0x000001e8245e0df0 nid=16032 runnable  
+
+"GC Thread#5" os_prio=2 cpu=6578.12ms elapsed=144.89s tid=0x000001e8245e09a0 nid=20564 runnable  
+
+"GC Thread#4" os_prio=2 cpu=6765.62ms elapsed=144.89s tid=0x000001e8245e0100 nid=26932 runnable  
+
+"GC Thread#3" os_prio=2 cpu=6828.12ms elapsed=144.89s tid=0x000001e8245e3070 nid=26044 runnable  
+
+"GC Thread#9" os_prio=2 cpu=6625.00ms elapsed=144.89s tid=0x000001e8245e1240 nid=25896 runnable  
+
+"GC Thread#1" os_prio=2 cpu=6765.62ms elapsed=144.89s tid=0x000001e8245e2c20 nid=27028 runnable  
+
+"VM Thread" os_prio=2 cpu=781.25ms elapsed=145.15s tid=0x000001e8245e1f30 nid=9032 runnable  
+
+"VM Periodic Task Thread" os_prio=2 cpu=0.00ms elapsed=145.15s tid=0x000001e824711170 nid=16888 waiting on condition  
+
+"G1 Service" os_prio=2 cpu=46.88ms elapsed=145.16s tid=0x000001e8245d53e0 nid=13800 runnable  
+
+"G1 Refine#0" os_prio=2 cpu=0.00ms elapsed=145.16s tid=0x000001e8245d2b00 nid=9852 runnable  
+
+"G1 Conc#0" os_prio=2 cpu=0.00ms elapsed=145.16s tid=0x000001e8051607b0 nid=12944 runnable  
+
+"G1 Main Marker" os_prio=2 cpu=0.00ms elapsed=145.16s tid=0x000001e80515fd70 nid=10640 runnable  
+
+"GC Thread#0" os_prio=2 cpu=6921.88ms elapsed=145.16s tid=0x000001e805147720 nid=10172 runnable  
+
+JNI global refs: 8, weak refs: 0
+
