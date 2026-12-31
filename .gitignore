@@ -20,3 +20,5 @@ data-manual/
 # Lab-04 benchmark data (5,000 rows per branch per day), never committed
 data-lab04/
 /SalesReport/
+# generated CSV files never go into Git (Lab-06: data-big/)
+data*/
