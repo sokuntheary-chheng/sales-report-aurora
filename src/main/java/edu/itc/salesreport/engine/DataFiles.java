@@ -6,6 +6,7 @@ import edu.itc.salesreport.ingest.TransactionParser;
 import edu.itc.salesreport.model.SaleTransaction;
 
 import java.io.IOException;
+import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.NoSuchFileException;
@@ -73,6 +74,30 @@ public final class DataFiles {
                 agg.reject(name + ":" + (i + 1) + " " + e.getMessage());
             }
         }
+    }
+
+    /** Lab-06: the day files of one branch, sorted by date. */
+    public static List<Path> files(YearMonth month, Path dataDir, String branch) {
+        try {
+            return list(month, dataDir, branch);
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** Lab-06: all lines of a file except the header. */
+    public static List<String> dataRows(Path file) {
+        try {
+            List<String> all = Files.readAllLines(file, StandardCharsets.UTF_8);
+            return all.subList(1, all.size());
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
+    }
+
+    /** Lab-06: reads, parses and adds up one day file. */
+    public static BranchTotals totalsOf(Path file) {
+        return BranchTotals.fromRows(dataRows(file));
     }
 
     /** Reads and parses one file into a new aggregator. */
