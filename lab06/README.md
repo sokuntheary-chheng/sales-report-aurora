@@ -9,8 +9,7 @@
 | process-run.md | 4 | worker processes, crash and hang drills, exit codes |
 | comparison.md | 5 | four models in one table |
 | adr-006-multitasking-model.md | 5 | the recommendation |
-
-The challenge was not done.
+| backpressure.md | Challenge | Flow back-pressure: bounded against unbounded |
 
 ## Inputs reused
 
@@ -31,4 +30,4 @@ The challenge was not done.
 
 | Date | Author(s) | Change |
 |------|-----------|--------|
-| 2026-12-31 | Sokuntheary Chheng | ObserveRun, IoBenchmark, CpuBenchmark, WorkerMain, ProcessReportEngine, ModelComparison, ADR-006 |
+| 2026-12-31 | Sokuntheary Chheng | ObserveRun, IoBenchmark, CpuBenchmark, WorkerMain, ProcessReportEngine, ModelComparison, ADR-006, FlowIngestion and its test |
